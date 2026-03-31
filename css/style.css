@@ -1,0 +1,267 @@
+* {
+	padding:0;
+	margin:0;
+	font-family: 'Quicksand', sans-serif;
+}
+body {
+	background-color: #f8f8f8;
+	font-family: Arial;
+}
+a {
+	color: inherit;
+	text-decoration: none;
+}
+#bg-login {
+	display: flex;
+	height: 100vh;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(to right,#8EB69B,#DAF1DE);
+}
+
+.box-login {
+	width: 300px;
+	min-height: 200px;
+	border:1px solid #ccc;
+	background-color: #DAF1DE;
+	padding:20px 25px;
+	box-sizing: border-box;
+	border-radius: 15px;
+	
+}
+.box-login h3 {
+	text-align: center;
+	margin-bottom: 20px;
+	
+}
+.input-control {
+	width:100%;
+	padding:10px;
+	margin-bottom: 15px;
+	box-sizing: border-box;
+}
+.btn {
+	padding:12px;
+	background-color:#8Eb69B;
+	color: #fff;
+	border:none;
+	cursor: pointer;
+	border-radius: 10px;
+	width: 100%;
+	
+	
+}
+header {
+	background-color: #8Eb69B;
+	color: #fff;
+}
+header ul{
+	align-items: center;
+}
+header li{
+	display: inline-block;
+}
+
+header ul li a{
+	padding: 20px;
+}
+
+footer {
+	padding:25px 0;
+}
+.container {
+	padding: 10px 0;
+	width: 85%;
+	margin: auto;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/*box*/
+.main{
+	display: flex;
+	justify-content: center;
+	margin-top: 100px;
+}
+.box {
+	background-color: #fff;
+	border:1px solid #ccc;
+	width: 500px;
+	padding:15px;
+	border-radius: 15px;
+	box-shadow: 0 15px 35px grey;
+	text-align: center;
+}
+.box h2{
+	font-size: 22px;
+	margin-bottom: 10px;
+	color:#8Eb69B ;
+}
+
+.box p{
+	font-size: 16px;
+	margin-bottom: 8px;
+	color: #444;
+}
+.btn-box {
+	padding:6px 18px;
+	background-color:#8Eb69B;
+	color: #fff;
+	border:none;
+	cursor: pointer;
+	border-radius: 10px;
+	width: 100%;
+}
+.footer {
+	padding:25px 0;
+	background-color: #333;
+	color: #fff;
+	text-align: center;
+}
+.box-menu{
+	background: #fff;
+	width: 220px;
+	padding: 35px;
+	border-radius: 12px;
+	text-align: center;
+	box-shadow: 0 10px 20px gray;
+	transition: 0,3s;
+}
+.dashboard-menu{
+	display: flex;
+	justify-content: center;
+	gap: 25px;
+	margin-top: 40px;
+}
+
+.menu-card p{
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+
+/*button logout*/
+.btn-logout{
+	margin-right: 20px;
+    padding:8px 18px;
+    background:#DAF1DE;
+    color:#fff;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+table{
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+}
+
+th{
+    background-color: #DAF1DE;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+tr:hover{
+    background-color: #ddd;
+}
+
+
+/* form biar ke tengah & rapi */
+.container form {
+	background: #fff;
+	padding: 25px;
+	border-radius: 15px;
+	box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+	width: 500px;
+	margin: auto;
+}
+
+/* tiap input group */
+.form-group {
+	margin-bottom: 15px;
+	display: flex;
+	flex-direction: column;
+}
+
+/* label */
+.form-group label {
+	margin-bottom: 5px;
+	font-weight: bold;
+	color: #555;
+}
+
+/* input & textarea */
+.form-group input,
+.form-group textarea,
+.form-group select {
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	font-size: 14px;
+	outline: none;
+	transition: 0.3s;
+}
+
+/* textarea khusus */
+.form-group textarea {
+	resize: none;
+	height: 100px;
+}
+
+/* tombol simpan */
+.btn {
+	margin-top: 10px;
+}
+
+
+/* ===== PERBAIKAN H2 ===== */
+.container h2 {
+	text-align: center;
+	margin-bottom: 25px;
+	color: #DAF1DE; /* lebih soft & elegan */
+	font-weight: 600;
+	letter-spacing: 1px;
+}
+
+/* ===== TOMBOL KEMBALI ===== */
+.btn1 {
+	display: block;
+	text-align: center;
+	margin: 15px auto;
+	padding: 10px;
+	width: 200px;
+	background-color: #DAF1DE;
+	color: #5f9f7f;
+	border-radius: 10px;
+	font-weight: bold;
+	transition: 0.3s;
+}
+
+/* hover biar interaktif */
+.btn1:hover {
+	background-color: #8EB69B;
+	color: #fff;
+}
+
+.container2 {
+	padding: 20px 0;
+	width: 85%;
+	margin: auto;
+	display: block; /* ubah dari flex ke block */
+}
+
